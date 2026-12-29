@@ -1,0 +1,5 @@
+*.exe
+*.o
+*.out
+bank
+account_*_statement.txt
